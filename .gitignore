@@ -1,0 +1,26 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.sqlite3
+config.yml
+models/
+reports/
+*.egg-info/
+build/
+dist/
+.coverage
+.env
+.env.*
+!.env.example
+*.sqlite3-*
+*.db
+*.db-*
+*.log
+*.pem
+*.key
+
+# C build and local paper simulation
+c/paper
+c/paper.exe
+c/state/
+c/.build/

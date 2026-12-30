@@ -1,6 +1,6 @@
 # Probability Paper Bot — C
 
-A paper-only Binance USDT perpetuals research simulator. The project uses public market data and never submits real orders. The original Python sources remain available in the Git history.
+A paper-only Binance USDT perpetuals research simulator. The project uses public market data and never submits real orders. This C port is based on the [original Python project](https://github.com/fJlakee/probability-paper-bot).
 
 ## Build and test
 
@@ -14,7 +14,7 @@ cd c
 ./paper demo-backtest
 ```
 
-The included build script can use the workspace’s Apple Silicon Zig compiler when present. Otherwise it uses Zig on the command path or the system C compiler. The executable is generated locally and is excluded from Git.
+The build script uses Zig on the command path or the system C compiler. The executable is generated locally and is excluded from Git.
 
 ## Run with market data
 
